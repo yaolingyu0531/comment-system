@@ -1,0 +1,13 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+a.out
+comment_system
+comment_system.exe
+
+# 编辑器与 IDE
+.vscode/
+.idea/
+*.swp
+*~
