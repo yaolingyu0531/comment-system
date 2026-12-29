@@ -5,6 +5,11 @@
 a.out
 comment_system
 comment_system.exe
+comments_data.txt
+
+# Python 测试缓存
+__pycache__/
+*.pyc
 
 # 编辑器与 IDE
 .vscode/
